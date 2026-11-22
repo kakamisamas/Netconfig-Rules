@@ -1,5 +1,5 @@
 # Netconfig-Rules: Other-AI
-# Exact union of complete upstream lists; unique rules: 258
+# Exact union of complete upstream lists; unique rules: 259
 # Domain, keyword, CIDR, IPv6 and ASN conditions are retained.
 
 # Upstream: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
@@ -255,6 +255,7 @@ DOMAIN-SUFFIX,youmind.site
 DOMAIN-SUFFIX,zed.dev
 DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
 DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,labs.google
 DOMAIN-KEYWORD,notebooklm.google

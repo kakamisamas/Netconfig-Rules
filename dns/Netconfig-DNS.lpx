@@ -858,6 +858,7 @@ withpersona.com = server:https://1.1.1.1/dns-query
 *.zed.dev = server:https://1.0.0.1/dns-query
 *alkalimakersuite-pa.clients6.google.com* = server:https://1.0.0.1/dns-query
 *anthropic* = server:https://1.0.0.1/dns-query
+*antigravity* = server:https://1.0.0.1/dns-query
 *apiproxy-device-prod-nlb-* = server:https://1.0.0.1/dns-query
 *avoddashs* = server:https://1.0.0.1/dns-query
 *claude* = server:https://1.0.0.1/dns-query
