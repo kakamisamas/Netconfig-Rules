@@ -36,12 +36,12 @@
     ]
   },
   "Gemini": {
-    "rules": 63,
+    "rules": 64,
     "types": [
       "DOMAIN",
       "DOMAIN-SUFFIX"
     ],
-    "sha256": "349dac1d2d161b99446e47290deb93e398d87f02ea2fd641683195568122526e",
+    "sha256": "a1abf322bb8200398ae516a56d1e3f5c0958e98fa9bec430f240159eaa01e800",
     "filtered_rules": 0,
     "sources": [
       {
@@ -55,9 +55,9 @@
       {
         "id": "AI-Gemini-Core",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list",
-        "rules": 49,
-        "new_unique_rules": 6,
-        "sha256": "7c9d8117d520f8e3dca5e7d4706a960d55a891b34e2b5daf4dcc625815a967e4",
+        "rules": 50,
+        "new_unique_rules": 7,
+        "sha256": "abcca8d6d8dca3556b4cd5e5c039873568236840361dab3403dc257c43744820",
         "snapshot": "upstream/AI-Gemini-Core.list"
       }
     ]
@@ -109,22 +109,22 @@
     ]
   },
   "Other-AI": {
-    "rules": 259,
+    "rules": 260,
     "types": [
       "DOMAIN",
       "DOMAIN-KEYWORD",
       "DOMAIN-SUFFIX",
       "DOMAIN-WILDCARD"
     ],
-    "sha256": "5452cd1b422766d31ac9ff3dad7d7175c96e228207a42a9aaece0ceeec6b7e43",
+    "sha256": "01e5816e6daa4c713b8bff92501a1fea8f8043289579687b3e167af3dd6c683f",
     "filtered_rules": 0,
     "sources": [
       {
         "id": "AI-Other-AI",
         "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list",
-        "rules": 259,
-        "new_unique_rules": 259,
-        "sha256": "2b1f9106b58bc370ab46d74cac31a29d95daa904e69c69fca556c517566fca39",
+        "rules": 260,
+        "new_unique_rules": 260,
+        "sha256": "f819a52cbc323eacf3ef810390d1a7a5598eaf19d183e34c4d56c29694f092ae",
         "snapshot": "upstream/AI-Other-AI.list"
       }
     ]

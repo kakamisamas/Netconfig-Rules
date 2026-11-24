@@ -1,5 +1,5 @@
 # Netconfig-Rules: Gemini
-# Exact union of complete upstream lists; unique rules: 63
+# Exact union of complete upstream lists; unique rules: 64
 # Domain, keyword, CIDR, IPv6 and ASN conditions are retained.
 
 # Upstream: https://raw.githubusercontent.com/HexTTX/Hex-Clash/main/Ai/Gemini.list
@@ -78,4 +78,5 @@ DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,makersuite.google.com

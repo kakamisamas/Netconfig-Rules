@@ -4,8 +4,8 @@
   "domestic_dns_rules": 110211,
   "domestic_dns_host_mappings": 219831,
   "claude_dns_host_mappings": 78,
-  "foreign_overlap_rules": 968,
-  "foreign_dns_host_mappings": 1667,
+  "foreign_overlap_rules": 969,
+  "foreign_dns_host_mappings": 1669,
   "derivation_version": 2,
   "query_routes": {
     "domestic": "DIRECT",
@@ -14,10 +14,10 @@
   },
   "source_sha256": {
     "Claude": "16d8490250f4b37dddd3ca3ee43a69aa39ba6e4b3d7a56638d200ac5ea755cb7",
-    "Gemini": "349dac1d2d161b99446e47290deb93e398d87f02ea2fd641683195568122526e",
+    "Gemini": "a1abf322bb8200398ae516a56d1e3f5c0958e98fa9bec430f240159eaa01e800",
     "Grok": "5d4008e00dc25cbe24628ad3c71ec542c5951cf04f5e20e95a8722232926c34d",
     "OpenAI": "30cef3e8da15339e7a6f9e3e03a99d92d7252cf05f292d6395d40c25581a05e3",
-    "Other-AI": "5452cd1b422766d31ac9ff3dad7d7175c96e228207a42a9aaece0ceeec6b7e43",
+    "Other-AI": "01e5816e6daa4c713b8bff92501a1fea8f8043289579687b3e167af3dd6c683f",
     "Steam": "1f32c8e33f957ccdf27f7806e2d7ca6433880c95a99fa7b0aa6955bd0f5f3e4f",
     "Domestic": "b17d6b1b835aaec736828126553fbceb498c61e978d51e82de77e93c08829bb8",
     "DNS-YouTube": "aba3aab10f9acdaa9c3120b808acd94674fa89e31079aeb299438a4ad690158b",
@@ -32,7 +32,7 @@
     "DNS-Bahamut": "5c6618ac00734921dae209bb812c1b61cc88523e158b856548153d1d3d8df2fd"
   },
   "output_sha256": {
-    "dns/Netconfig-DNS.lpx": "e7a7a3a11ec3b5bd1ffc1e2e2d7692a22bc245d999cb4ca23c427b73922f3f2d",
-    "rules/DNS-Proxy.list": "706fc3d9e7c160f6c1c934f8c0314405b0f3de76a718f5ffeaad1142f23facb7"
+    "dns/Netconfig-DNS.lpx": "91267ece97b9ae23b59a5132ae696f88a135c37130c38737c39ea5e8876c9486",
+    "rules/DNS-Proxy.list": "8b45962ea8bbc33ec6c50ce6830723e159839fc64a95d3e73f97d858d5df7aec"
   }
 }
