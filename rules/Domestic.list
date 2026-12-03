@@ -1,5 +1,5 @@
 # Netconfig-Rules: Domestic
-# Exact union of complete upstream lists; unique rules: 110256
+# Exact union of complete upstream lists; unique rules: 110260
 # Domain, keyword, CIDR, IPv6 and ASN conditions are retained.
 
 # Upstream: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
@@ -36693,6 +36693,7 @@ DOMAIN-SUFFIX,gdokpackaging.com
 DOMAIN-SUFFIX,gdolai.com
 DOMAIN-SUFFIX,gdou.com
 DOMAIN-SUFFIX,gdpace.com
+DOMAIN-SUFFIX,gdpass.com
 DOMAIN-SUFFIX,gdpcdz.com
 DOMAIN-SUFFIX,gdpdd.com
 DOMAIN-SUFFIX,gdpengquan.com
@@ -41686,6 +41687,7 @@ DOMAIN-SUFFIX,gzmould.com
 DOMAIN-SUFFIX,gzmpc.com
 DOMAIN-SUFFIX,gzmri.com
 DOMAIN-SUFFIX,gzmstech.com
+DOMAIN-SUFFIX,gzmtr.cc
 DOMAIN-SUFFIX,gzmtr.com
 DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gzmylike.com
@@ -79901,6 +79903,7 @@ DOMAIN-SUFFIX,shenzheninvestment.com
 DOMAIN-SUFFIX,shenzhenjgw.com
 DOMAIN-SUFFIX,shenzhenlianhua.com
 DOMAIN-SUFFIX,shenzhenmakerfaire.com
+DOMAIN-SUFFIX,shenzhenmc.com
 DOMAIN-SUFFIX,shenzhenshouxin.com
 DOMAIN-SUFFIX,shenzhenshuixie.com
 DOMAIN-SUFFIX,shenzhentong.com
@@ -103767,6 +103770,7 @@ DOMAIN-SUFFIX,yoyojlb.com
 DOMAIN-SUFFIX,yoyokko.com
 DOMAIN-SUFFIX,yoyoogo.com
 DOMAIN-SUFFIX,yoyosc.com
+DOMAIN-SUFFIX,yoyoticket.com
 DOMAIN-SUFFIX,yoyotown.com
 DOMAIN-SUFFIX,yoyou.com
 DOMAIN-SUFFIX,yoytang.com

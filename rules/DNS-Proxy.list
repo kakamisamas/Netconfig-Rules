@@ -172,9 +172,11 @@ DOMAIN-SUFFIX,adventuresbydisney.com
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,aiv-cdn.net
@@ -530,6 +532,7 @@ DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
@@ -778,6 +781,7 @@ DOMAIN-SUFFIX,us-west-2.amazonaws.com
 DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,valvesoftware.com
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,viblast.com
 DOMAIN-SUFFIX,video.google.com
 DOMAIN-SUFFIX,warnermediacdn.com
