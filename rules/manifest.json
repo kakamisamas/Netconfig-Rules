@@ -167,20 +167,20 @@
     ]
   },
   "Domestic": {
-    "rules": 110165,
+    "rules": 109481,
     "types": [
       "DOMAIN",
       "DOMAIN-SUFFIX"
     ],
-    "sha256": "1a0025c9c6a5c6c9b421f070b4b535cceaf11f14347a69e3d1881db0b1139ce2",
+    "sha256": "d92de9c89ade2cd02ba5b6606a3a1220a1ffbcb801b9469d6541962e62a60a7e",
     "filtered_rules": 0,
     "sources": [
       {
         "id": "Domestic-Loyalsoldier",
         "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt",
-        "rules": 110165,
-        "new_unique_rules": 110165,
-        "sha256": "07b085fbd4457e6861c2cee616d6eb9066c86ecac49602cebca9da9ffd8524ed",
+        "rules": 109481,
+        "new_unique_rules": 109481,
+        "sha256": "4b641f16a3c6ce9fd7ccf9ac88772e4ee621d6a2f4a63ea18ace9c7222d92ee3",
         "snapshot": "upstream/Domestic-Loyalsoldier.list"
       }
     ]
