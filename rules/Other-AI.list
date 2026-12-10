@@ -1,5 +1,5 @@
 # Netconfig-Rules: Other-AI
-# Exact union of complete upstream lists; unique rules: 269
+# Exact union of complete upstream lists; unique rules: 271
 # Domain, keyword, CIDR, IPv6 and ASN conditions are retained.
 
 # Upstream: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
@@ -240,6 +240,8 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
