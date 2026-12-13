@@ -1,11 +1,11 @@
 {
   "domestic_source": "rules/Domestic.list",
-  "domestic_source_rules": 108681,
-  "domestic_dns_rules": 108640,
-  "domestic_dns_host_mappings": 216692,
+  "domestic_source_rules": 108645,
+  "domestic_dns_rules": 108604,
+  "domestic_dns_host_mappings": 216620,
   "claude_dns_host_mappings": 78,
-  "foreign_overlap_rules": 979,
-  "foreign_dns_host_mappings": 1686,
+  "foreign_overlap_rules": 986,
+  "foreign_dns_host_mappings": 1694,
   "derivation_version": 2,
   "query_routes": {
     "domestic": "DIRECT",
@@ -14,12 +14,12 @@
   },
   "source_sha256": {
     "Claude": "16d8490250f4b37dddd3ca3ee43a69aa39ba6e4b3d7a56638d200ac5ea755cb7",
-    "Gemini": "a1abf322bb8200398ae516a56d1e3f5c0958e98fa9bec430f240159eaa01e800",
+    "Gemini": "c383d2240f2ab64247d1550dafc251dd6d9e8cc47b6c90e087cf8ac4b9f59022",
     "Grok": "5d4008e00dc25cbe24628ad3c71ec542c5951cf04f5e20e95a8722232926c34d",
     "OpenAI": "30cef3e8da15339e7a6f9e3e03a99d92d7252cf05f292d6395d40c25581a05e3",
-    "Other-AI": "1db578568db067a80af0c9d7de15ccc527e0f1313328ebf3ee7e8ac4bbcc07b4",
+    "Other-AI": "7bf5fdc00d2aefddc45c544e486461a351e2e50e66b635662ee22afa4bfbab58",
     "Steam": "1f32c8e33f957ccdf27f7806e2d7ca6433880c95a99fa7b0aa6955bd0f5f3e4f",
-    "Domestic": "5c94f5b7a850cabc8718ba62300b7e9e57aa392577f7fe61667170109f5f278b",
+    "Domestic": "0553563420d65bf83147c52967383ac86e95ca8aa7919c8ad8b0c69f8bf02c10",
     "DNS-YouTube": "aba3aab10f9acdaa9c3120b808acd94674fa89e31079aeb299438a4ad690158b",
     "DNS-Netflix": "ecf67cdae0468902b9b72f028d22b3bbe2c5e12607c855d2c108c6f7d497113a",
     "DNS-Disney": "65ededc7b608e440f3d918f6e95b19ca52460c8fe368dbd9e840b4bc8669f753",
@@ -32,7 +32,7 @@
     "DNS-Bahamut": "5c6618ac00734921dae209bb812c1b61cc88523e158b856548153d1d3d8df2fd"
   },
   "output_sha256": {
-    "dns/Netconfig-DNS.lpx": "3ce744719bc0a05744be97fa34318b5f9e89e263c7117fd15005de8bc2235e7e",
-    "rules/DNS-Proxy.list": "326b39fabbabbdd13c1f5408e67a7e1c4feed9ada1d17bce318c8fed91324f97"
+    "dns/Netconfig-DNS.lpx": "153295c7abe38ae331e4b0879b68ac2803d1cfb588f438fdbfd62aca831aab2c",
+    "rules/DNS-Proxy.list": "6b4eccb0a1972f3d716411a46e91a37491f83a7d6969ae42b81b0e42772631be"
   }
 }

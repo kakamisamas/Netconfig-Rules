@@ -3,14 +3,19 @@ DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,ab.chatgpt.com
 DOMAIN,ai.google.dev
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,api-js.mixpanel.com
 DOMAIN,api.github.com
 DOMAIN,api.imem.app
@@ -133,6 +138,7 @@ DOMAIN,steamvideo-a.akamaihd.net
 DOMAIN,sydney.bing.com
 DOMAIN,trae-api-sg.mchost.guru
 DOMAIN,waa-pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,wmsjsteam.com
 DOMAIN,www.amazon.com
@@ -656,6 +662,7 @@ DOMAIN-SUFFIX,pv-cdn.net
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,quiz.directory
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
