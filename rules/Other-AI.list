@@ -1,5 +1,5 @@
 # Netconfig-Rules: Other-AI
-# Exact union of complete upstream lists; unique rules: 279
+# Exact union of complete upstream lists; unique rules: 280
 # Domain, keyword, CIDR, IPv6 and ASN conditions are retained.
 
 # Upstream: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
@@ -264,6 +264,7 @@ DOMAIN-SUFFIX,themeforest.net
 DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
