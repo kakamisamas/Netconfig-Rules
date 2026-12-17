@@ -109,22 +109,22 @@
     ]
   },
   "Other-AI": {
-    "rules": 280,
+    "rules": 282,
     "types": [
       "DOMAIN",
       "DOMAIN-KEYWORD",
       "DOMAIN-SUFFIX",
       "DOMAIN-WILDCARD"
     ],
-    "sha256": "bcf5324ef854915289f5f8ef3c7a80d87f38c8d8cb036a12eab8375c0a77f630",
+    "sha256": "b307747bf62338bd159308970c072940ce66bd64c77d89322cfa7e0ccd42922a",
     "filtered_rules": 0,
     "sources": [
       {
         "id": "AI-Other-AI",
         "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list",
-        "rules": 280,
-        "new_unique_rules": 280,
-        "sha256": "0be1c1e26f32f39c26cb9bc4ac9858d40c34a69ee88f1f671e988b851d615628",
+        "rules": 282,
+        "new_unique_rules": 282,
+        "sha256": "3a03495ad685dabf5598cc3ebc556ea80603a87d55da2dae4672d994be436413",
         "snapshot": "upstream/AI-Other-AI.list"
       }
     ]
@@ -167,20 +167,20 @@
     ]
   },
   "Domestic": {
-    "rules": 108563,
+    "rules": 108652,
     "types": [
       "DOMAIN",
       "DOMAIN-SUFFIX"
     ],
-    "sha256": "8379e32d4759a1a7cb20e910d13e7852cf487ddd068332a0a1339dcc3dd88434",
+    "sha256": "0873f6419f7142a7bb9c50ee564915b8c61c3caf4e6da6a3bb2004d32e9ed16f",
     "filtered_rules": 0,
     "sources": [
       {
         "id": "Domestic-Loyalsoldier",
         "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt",
-        "rules": 108563,
-        "new_unique_rules": 108563,
-        "sha256": "2886eea2f6ea549104c0540b7d1c464aecd1d9c972f73eab76816f780bd30d15",
+        "rules": 108652,
+        "new_unique_rules": 108652,
+        "sha256": "a33a46873d5901adc4523f040436c21e927aea3d0776c080c607a662d05bf13d",
         "snapshot": "upstream/Domestic-Loyalsoldier.list"
       }
     ]
