@@ -216,6 +216,7 @@ DOMAIN-SUFFIX,bamgrid.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,beautyandthebeastmusical.co.uk
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,braze.com
 DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,bytedapm.com
@@ -542,6 +543,9 @@ DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
@@ -753,6 +757,8 @@ DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,streamingdisney.net
 DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tabbit.ai
@@ -794,6 +800,8 @@ DOMAIN-SUFFIX,underlords.com
 DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,us-west-2.amazonaws.com
 DOMAIN-SUFFIX,usercontent.dev
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,vibes.ai
