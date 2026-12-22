@@ -1,8 +1,8 @@
 {
   "domestic_source": "rules/Domestic.list",
-  "domestic_source_rules": 108202,
-  "domestic_dns_rules": 108182,
-  "domestic_dns_host_mappings": 216319,
+  "domestic_source_rules": 108156,
+  "domestic_dns_rules": 108136,
+  "domestic_dns_host_mappings": 216227,
   "claude_dns_host_mappings": 78,
   "foreign_overlap_rules": 997,
   "foreign_dns_host_mappings": 1717,
@@ -19,7 +19,7 @@
     "OpenAI": "30cef3e8da15339e7a6f9e3e03a99d92d7252cf05f292d6395d40c25581a05e3",
     "Other-AI": "81f24e99e4832634e8641505586c40aea7d109a914d102c3f1d423376862b0f0",
     "Steam": "1f32c8e33f957ccdf27f7806e2d7ca6433880c95a99fa7b0aa6955bd0f5f3e4f",
-    "Domestic": "0cb093bce122a6475296cb828b8ae6e5bf9e976b247fec65f5dccac221957b5f",
+    "Domestic": "ea1c9edaaae77875a23880da551524df1952394a0c77dc4226ff0258a324c21e",
     "DNS-YouTube": "aba3aab10f9acdaa9c3120b808acd94674fa89e31079aeb299438a4ad690158b",
     "DNS-Netflix": "ecf67cdae0468902b9b72f028d22b3bbe2c5e12607c855d2c108c6f7d497113a",
     "DNS-Disney": "65ededc7b608e440f3d918f6e95b19ca52460c8fe368dbd9e840b4bc8669f753",
@@ -32,7 +32,7 @@
     "DNS-Bahamut": "5c6618ac00734921dae209bb812c1b61cc88523e158b856548153d1d3d8df2fd"
   },
   "output_sha256": {
-    "dns/Netconfig-DNS.lpx": "6a34548115df9fa8b2064475fc17b7f69946666264eb5bf0d0b9670360a8453d",
+    "dns/Netconfig-DNS.lpx": "8ff00399fede816d32cc712e5c03a2ae4a6130cc327309f92dbc501de308722e",
     "rules/DNS-Proxy.list": "9d8bd2fa1c11d8f29a9651121878983a25699ca196f7db1e28635e58ce3c4b40"
   }
 }
