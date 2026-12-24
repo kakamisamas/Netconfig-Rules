@@ -73,17 +73,17 @@ DOMAIN-SUFFIX,stitch.withgoogle.com
 
 # Upstream: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list
 # Upstream comments retained below:
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
-DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
-DOMAIN,aicode.clients.google.com
-DOMAIN,aicode.clients6.google.com
-DOMAIN,antigravity.static.usercontent.goog
-DOMAIN-SUFFIX,g.ai
-DOMAIN-SUFFIX,gemma.ai
-DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com

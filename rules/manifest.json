@@ -22,7 +22,7 @@
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/anthropic.list",
         "rules": 21,
         "new_unique_rules": 2,
-        "sha256": "3ca6cf7858c12a273c149326cc90086e20c5121188b112fb7c55f3d4f6911cd2",
+        "sha256": "34460b6b484c5b465085cdf5d89eb38304874c83c22a6147ceab19a1ff545079",
         "snapshot": "upstream/AI-Claude-Core.list"
       },
       {
@@ -41,7 +41,7 @@
       "DOMAIN",
       "DOMAIN-SUFFIX"
     ],
-    "sha256": "150d03907432e865853a78acbdff219276e93f475e7f68aeb67c8a056f4b9161",
+    "sha256": "ab30e66ea7718225db47b7d8a18fce04e0ec2a2d9cd8f1f2463075becf16eff0",
     "filtered_rules": 0,
     "sources": [
       {
@@ -57,7 +57,7 @@
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list",
         "rules": 58,
         "new_unique_rules": 14,
-        "sha256": "dbfa0d450e0980d4e4f5af7b014e259536d2457158d6f66430896bdf84d8adb5",
+        "sha256": "778905ad784a8855cb2ef3a8e721d251fb8d21d0126c83ba0d4f548f424328e9",
         "snapshot": "upstream/AI-Gemini-Core.list"
       }
     ]
@@ -84,7 +84,7 @@
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/xai.list",
         "rules": 5,
         "new_unique_rules": 1,
-        "sha256": "57efbb43c4eeedb41fa54182aea6b90907cdcde312b75e657593d6b38d3ded1f",
+        "sha256": "97c6f71718f63c4acff42a7db5a9fce1dd56873d065e58bc9ce246fa9cc021f6",
         "snapshot": "upstream/AI-Grok-Core.list"
       }
     ]
@@ -137,7 +137,7 @@
       "DOMAIN-SUFFIX",
       "IP-CIDR"
     ],
-    "sha256": "1f32c8e33f957ccdf27f7806e2d7ca6433880c95a99fa7b0aa6955bd0f5f3e4f",
+    "sha256": "1af3fcba4213944777a82c458524d31300dce251d350822c122ffaf83f288b8a",
     "filtered_rules": 0,
     "sources": [
       {
@@ -153,7 +153,7 @@
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/steam.list",
         "rules": 61,
         "new_unique_rules": 28,
-        "sha256": "d1e5e1981ea00317b7f691da269cf53cd1110aeda34d43cb3acd7da521e2ad23",
+        "sha256": "90d36398166f6c4928b472fceff7c49afce165ba25b6d8602604e2f88dda834c",
         "snapshot": "upstream/Steam-Core.list"
       },
       {
