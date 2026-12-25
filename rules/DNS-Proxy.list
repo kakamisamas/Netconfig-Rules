@@ -4,11 +4,16 @@ DOMAIN,ab.chatgpt.com
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
@@ -66,8 +71,10 @@ DOMAIN,f3b7q2p3.ssl.hwcdn.net
 DOMAIN,feedback.anthropic.com
 DOMAIN,fls-na.amazon.com
 DOMAIN,fonts.gstatic.com
+DOMAIN,geller-pa.googleapis.com
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN,graph.facebook.com
 DOMAIN,grok.x.com
 DOMAIN,gspe1-ssl.ls.apple.com
@@ -76,6 +83,7 @@ DOMAIN,h-netflix.online-metrix.net
 DOMAIN,heads-ak-spotify-com.akamaized.net
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,imagine.meta.com
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,lh3.googleusercontent.com
@@ -104,8 +112,10 @@ DOMAIN,platform.claude.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,preview.claude.ai
+DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,s.gravatar.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,signaler-pa.clients6.google.com
@@ -180,6 +190,8 @@ DOMAIN-SUFFIX,adventuresbydisney.com
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
