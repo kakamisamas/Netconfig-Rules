@@ -109,22 +109,22 @@
     ]
   },
   "Other-AI": {
-    "rules": 296,
+    "rules": 297,
     "types": [
       "DOMAIN",
       "DOMAIN-KEYWORD",
       "DOMAIN-SUFFIX",
       "DOMAIN-WILDCARD"
     ],
-    "sha256": "efe72049241086fd67b229861a689de4306563945235adfc524e517e524223a8",
+    "sha256": "34d357bc6808124427a71a6d2f53550a9a7526cd8405d3887cf423ff7a4cd4b0",
     "filtered_rules": 0,
     "sources": [
       {
         "id": "AI-Other-AI",
         "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list",
-        "rules": 296,
-        "new_unique_rules": 296,
-        "sha256": "6aaffac51ad67efe696c8e67fba9f15d8881cbaa337aedfc5327d2626d84d82d",
+        "rules": 297,
+        "new_unique_rules": 297,
+        "sha256": "bea6ef09254ac9d5b1207a52516bee043a6c124ee4cf731a2f9ccc7f569ca8ae",
         "snapshot": "upstream/AI-Other-AI.list"
       }
     ]
